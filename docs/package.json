@@ -9,10 +9,10 @@
     "typecheck": "tsc --noEmit -p scripts"
   },
   "devDependencies": {
-    "@astrojs/starlight": "^0.42.5",
+    "@astrojs/starlight": "^0.43.0",
     "@types/bun": "1.4.2",
     "astro": "^7.3.5",
-    "starlight-links-validator": "^0.26.0",
+    "starlight-links-validator": "^0.27.0",
     "typescript": "^6.0.3"
   }
 }
