@@ -2,7 +2,7 @@
 // CSS. mise.toml pins it; CI's lint job runs `biome ci`, and `bun run lint` /
 // `bun run format` run it locally.
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   // .gitignore decides what is skipped: node_modules, build output, the docs
   // site's generated.json.
   "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true, "defaultBranch": "main" },
