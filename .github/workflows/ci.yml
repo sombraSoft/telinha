@@ -139,7 +139,7 @@ jobs:
       - if: runner.os == 'Windows'
         uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
-          dotnet-version: 10.0.x
+          dotnet-version: 11.0.x
       # NuGet's packages, keyed on the tray's lock files: restored here and
       # saved by pushes to main only, as with Bun's. The restore is locked (CI
       # is set, see tray/Directory.Build.props), so a lock file out of step
@@ -316,7 +316,7 @@ jobs:
       - if: runner.os == 'Windows'
         uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
         with:
-          dotnet-version: 10.0.x
+          dotnet-version: 11.0.x
       # The test job's NuGet cache (it holds the tray's packages too); only
       # that job saves it.
       - if: runner.os == 'Windows'
