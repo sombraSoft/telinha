@@ -9,7 +9,7 @@
 
 # The one Bun image every Bun stage uses, so Renovate and the version checks
 # see a single line.
-ARG BUN_IMAGE=oven/bun:1.4.2-alpine@sha256:d888c0ae6c86d7866ff10c5aafdd9077b36aee6455b33dd270fb93c0dd5cef6f
+ARG BUN_IMAGE=oven/bun:1.5.0-alpine@sha256:7e147893b5d516a55e86dddb9e2613c9ff255533f43d88ae870f5fc86e897645
 
 FROM --platform=$BUILDPLATFORM ${BUN_IMAGE} AS build
 WORKDIR /app
